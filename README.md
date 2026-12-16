@@ -36,4 +36,6 @@ times a week, as part of [e18e](https://e18e.dev)'s effort to clean up the JavaS
 - [typescript-eslint/typescript-eslint#13132](https://github.com/typescript-eslint/typescript-eslint/pull/13132) feat(eslint-plugin): [strict-boolean-expressions] add allowEnum option
 <!-- recent-prs:end -->
 
+If my open source work has helped you, you can [sponsor me on GitHub](https://github.com/sponsors/maksimgm) :heart:
+
 I'm currently open to senior frontend and full-stack engineering roles.
